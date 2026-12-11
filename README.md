@@ -2,7 +2,7 @@
 
 **Desenvolvedor Backend Java · APIs REST · PostgreSQL · AWS Lambda**
 
-[LinkedIn](https://www.linkedin.com/in/danilomendesaraujo/) · Recife, PE
+[LinkedIn](https://www.linkedin.com/in/danilomendesaraujo/) · [Portfólio](https://danilo-mendes-engenharia.danilodev-br.chatgpt.site) · Recife, PE
 
 Trabalho com sistemas de logística e transporte, da regra de negócio à entrega. Na GW Sistemas, desenvolvo e sustento funcionalidades em Java 8/17 e PostgreSQL, incluindo APIs, integrações assíncronas com AWS Lambda e implementação de regras fiscais no software. Também atuo na interface com Vue.js ou React, conforme o projeto.
 
